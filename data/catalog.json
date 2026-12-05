@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T03:31:30Z",
+  "generated_at": "2026-12-05T11:05:45Z",
   "stats": {
-    "total_tools": 135,
-    "genuinely_free": 135,
-    "open_source": 87,
+    "total_tools": 137,
+    "genuinely_free": 137,
+    "open_source": 88,
     "free_api_count": 62,
-    "average_score": 86.2
+    "average_score": 86.1
   },
   "tools": [
     {
@@ -3393,7 +3393,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-22",
+      "last_verification_date": "2026-12-05",
       "official_documentation": "https://docs.ollama.com",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using ollama's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -3488,7 +3488,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-22",
+      "last_verification_date": "2026-12-05",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Klad, a paint app your coding agent can drive (source's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -3578,7 +3578,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-22",
+      "last_verification_date": "2026-12-05",
       "official_documentation": "https://sebastianraschka.com/faq/docs/rope-vs-absolute-positional-embeddings.html",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Architecture trends's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -3669,7 +3669,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-22",
+      "last_verification_date": "2026-12-05",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using KQuant's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -4025,7 +4025,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-22",
+      "last_verification_date": "2026-12-05",
       "official_documentation": "https://huggingface.co/docs",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using salesforce's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -4174,6 +4174,97 @@
       "pricing_url": "https://github.com/DivyanshGolyan/rui",
       "web_only": false,
       "free_quota_cadence": "UNKNOWN"
+    },
+    {
+      "id": 136,
+      "canonical_key": "gh:stageproof/stageproof",
+      "name": "Stageproof",
+      "official_website": "https://github.com/stageproof/stageproof",
+      "category": "AI and Machine Learning",
+      "subcategory": "AI evaluation and observability",
+      "short_description": "Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai evaluation and observability utility with direct workflow support.",
+      "free_plan_details": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 30 seconds",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (Apache-2.0)",
+      "github_repository": "https://github.com/stageproof/stageproof",
+      "supported_os": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-05",
+      "official_documentation": "https://docs.github.com/en",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Stageproof's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 89.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 15.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 89.0,
+        "explanation": "Score 89.0/100 — Free(24.0/25) + Usefulness(15.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate Stageproof into your full-stack & dev automation stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Software Engineering",
+          "API & Backend Design",
+          "Developer Productivity"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Full-Stack & Dev Automation"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=50721854",
+        "https://github.com/pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "full-stack & dev automation"
+      ],
+      "stars": 9,
+      "license_name": "Apache-2.0",
+      "discovery_date": "2026-12-05",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-05T11:05:41Z",
+      "updated_at": "2026-12-05T11:05:41Z",
+      "direct_app_url": "https://github.com/stageproof/stageproof",
+      "pricing_url": "https://github.com/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
     },
     {
       "id": 109,
@@ -5990,20 +6081,20 @@
     {
       "id": 1,
       "canonical_key": "gh:unslothai/unsloth",
-      "name": "Inkling-2-Mini-GGUF",
-      "official_website": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "name": "Qwen4-35B-A3B-GGUF",
+      "official_website": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "category": "Image and Design",
       "subcategory": "AI image generation",
-      "short_description": "Trending open-weights model (unsloth/Inkling-2-Mini-GGUF) for image-text-to-text; 238,152 downloads.",
+      "short_description": "Trending open-weights model (unsloth/Qwen4-35B-A3B-GGUF) for image-text-to-text; 3,578,373 downloads.",
       "main_capabilities": [
         "Gguf",
-        "Conversational",
-        "Image Text To Text",
-        "Moe"
+        "Unsloth",
+        "Qwen",
+        "Qwen4_Moe"
       ],
-      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai image generation utility with Local OpenAI-Compatible API workflow support.",
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai image generation utility with Free API workflow support.",
       "free_plan_details": "Open-source (Apache-2.0) — free for local & commercial/student use.",
-      "free_usage_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "free_usage_limits": "Observed free quota: 2048 tokens; 262,144 tokens; 131,072 tokens",
       "credit_card_required": "No",
       "registration_required": "No",
       "open_source_status": "Open Source (Apache-2.0)",
@@ -6011,17 +6102,18 @@
       "supported_os": [
         "Windows",
         "Linux",
-        "macOS"
+        "macOS",
+        "Web"
       ],
-      "api_availability": "Local OpenAI-Compatible API",
+      "api_availability": "Free API",
       "local_installation_available": "Yes",
       "important_limitations": [
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-22",
+      "last_verification_date": "2026-12-05",
       "official_documentation": "https://huggingface.co/docs",
-      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Inkling-2-Mini-GGUF's Free Open Source.",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Qwen4-35B-A3B-GGUF's Free Open Source.",
       "free_tier_type": "Free Open Source",
       "is_genuinely_free": true,
       "india_available": "Yes",
@@ -6040,7 +6132,7 @@
         "explanation": "Score 87.5/100 — Free(24.0/25) + Usefulness(14.0/20) + Reliability(14.0/15) + Student(12.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
       },
       "personalization": {
-        "how_to_use": "Integrate Inkling-2-Mini-GGUF into your ai engineering & applied ml stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "how_to_use": "Integrate Qwen4-35B-A3B-GGUF into your ai engineering & applied ml stack on Windows 11. 35B parameter model exceeds 6GB RTX 4050 VRAM at standard precision; offload layers to 16GB system RAM or use free cloud APIs. Use its free open source access to prototype without burning your student budget.",
         "skills_developed": [
           "LLM Systems Engineering",
           "RAG / Vector Search",
@@ -6051,34 +6143,34 @@
         "useful_for_college_projects": true,
         "helps_startup_building": true,
         "improves_productivity": true,
-        "can_run_on_laptop": "Yes (Native Windows 11)",
-        "cloud_usage_necessary": "No",
-        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "can_run_on_laptop": "Partial (Needs Cloud or Heavy Quantization >6GB VRAM)",
+        "cloud_usage_necessary": "Recommended for >13B weights",
+        "hardware_fit_notes": "35B parameter model exceeds 6GB RTX 4050 VRAM at standard precision; offload layers to 16GB system RAM or use free cloud APIs.",
         "priority_track": "AI Engineering & Applied ML"
       },
       "sources": [
-        "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "https://huggingface.co/pricing"
       ],
       "tags": [
         "gguf",
-        "conversational",
-        "image-text-to-text",
-        "moe",
         "unsloth",
+        "qwen",
+        "qwen4_moe",
+        "image-text-to-text",
         "image",
         "ai engineering & applied ml"
       ],
-      "stars": 79949,
+      "stars": 80948,
       "license_name": "Apache-2.0",
       "discovery_date": "2026-11-12",
       "status": "active",
       "user_rating": null,
       "is_saved": false,
-      "previous_pricing_info": "",
+      "previous_pricing_info": "Open-source (Apache-2.0) — free for local & commercial/student use. | Limits: Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
       "created_at": "2026-11-12T10:40:46Z",
-      "updated_at": "2026-11-22T10:10:30Z",
-      "direct_app_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "updated_at": "2026-12-05T11:05:41Z",
+      "direct_app_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "pricing_url": "https://huggingface.co/pricing",
       "web_only": false,
       "free_quota_cadence": "Unlimited"
@@ -11332,6 +11424,93 @@
       "free_quota_cadence": "Free Tier"
     },
     {
+      "id": 137,
+      "canonical_key": "web:offlaneai.com",
+      "name": "AI tools that run in browser via WebGPU with no uploads",
+      "official_website": "https://offlaneai.com/",
+      "category": "AI and Machine Learning",
+      "subcategory": "RAG and vector databases",
+      "short_description": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: AI tools that run in browser via WebGPU with no uploads."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Freemium Useful Free; delivers strong rag and vector databases utility with direct workflow support.",
+      "free_plan_details": "Verified Freemium Useful Free via official site/pricing signals (open-source, apache-2.0, bsd).",
+      "free_usage_limits": "Observed free quota: 10 minutes per minute",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Closed Source / Free Service",
+      "github_repository": "",
+      "supported_os": [
+        "Web"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Verify rate limits on official docs before heavy hackathon traffic."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-05",
+      "official_documentation": "UNKNOWN",
+      "best_student_use_case": "Build a portfolio-grade rag and vector databases module or 24-hour hackathon MVP on your RTX 4050 laptop.",
+      "free_tier_type": "Freemium Useful Free",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 76.0,
+      "score_breakdown": {
+        "free_functionality": 15.0,
+        "practical_usefulness": 13.5,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 2.0,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 76.0,
+        "explanation": "Score 76.0/100 — Free(15.0/25) + Usefulness(13.5/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(2.0/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate AI tools that run in browser via WebGPU with no uploads into your creative & multimodal ai stack on Windows 11. Runs in Windows 11 browser; compute handled on free cloud tier. Use its freemium useful free access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": false,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Browser)",
+        "cloud_usage_necessary": "Yes",
+        "hardware_fit_notes": "Runs in Windows 11 browser; compute handled on free cloud tier.",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=50766754",
+        "https://offlaneai.com/"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 33,
+      "license_name": "Proprietary",
+      "discovery_date": "2026-12-05",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-05T11:05:41Z",
+      "updated_at": "2026-12-05T11:05:41Z",
+      "direct_app_url": "https://offlaneai.com/",
+      "pricing_url": "https://offlaneai.com/",
+      "web_only": true,
+      "free_quota_cadence": "Daily Reset"
+    },
+    {
       "id": 101,
       "canonical_key": "web:taskless.io",
       "name": "Taskless, turn AGENTS.md and PR comments into runnab",
@@ -12309,6 +12488,42 @@
     }
   ],
   "pricing_history": [
+    {
+      "id": 140,
+      "canonical_key": "web:offlaneai.com",
+      "tool_name": "AI tools that run in browser via WebGPU with no uploads",
+      "old_free_plan": "",
+      "new_free_plan": "Verified Freemium Useful Free via official site/pricing signals (open-source, apache-2.0, bsd).",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 10 minutes per minute",
+      "change_type": "initial",
+      "source_url": "https://offlaneai.com/",
+      "detected_at": "2026-12-05T11:05:41Z"
+    },
+    {
+      "id": 139,
+      "canonical_key": "gh:unslothai/unsloth",
+      "tool_name": "Qwen4-35B-A3B-GGUF",
+      "old_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "old_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "new_limits": "Observed free quota: 2048 tokens; 262,144 tokens; 131,072 tokens",
+      "change_type": "updated",
+      "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "detected_at": "2026-12-05T11:05:41Z"
+    },
+    {
+      "id": 138,
+      "canonical_key": "gh:stageproof/stageproof",
+      "tool_name": "Stageproof",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 30 seconds",
+      "change_type": "initial",
+      "source_url": "https://github.com/stageproof/stageproof",
+      "detected_at": "2026-12-05T11:05:41Z"
+    },
     {
       "id": 137,
       "canonical_key": "gh:vllm-project/vllm",
@@ -13712,45 +13927,31 @@
       "change_type": "initial",
       "source_url": "https://github.com/FrigadeHQ/yogurt",
       "detected_at": "2026-11-12T10:40:46Z"
-    },
-    {
-      "id": 20,
-      "canonical_key": "gh:vaitko/locan-tools",
-      "tool_name": "Websites for local businesses built fom reviews, kee",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (AGPL-3.0) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://locan.ai/",
-      "detected_at": "2026-11-12T10:40:46Z"
-    },
-    {
-      "id": 19,
-      "canonical_key": "gh:r6410418/jackrong-llm-finetuning-guide",
-      "tool_name": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "detected_at": "2026-11-12T10:40:46Z"
-    },
-    {
-      "id": 18,
-      "canonical_key": "gh:danoszz/penthera",
-      "tool_name": "Penthera, offline pentest security scanner (open",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (MIT) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://github.com/danoszz/penthera",
-      "detected_at": "2026-11-12T10:40:46Z"
     }
   ],
   "discovery_runs": [
+    {
+      "id": 37,
+      "run_type": "daily",
+      "started_at": "2026-12-05T11:05:22Z",
+      "finished_at": "2026-12-05T11:05:45Z",
+      "status": "success",
+      "candidates_scanned": 68,
+      "new_tools_added": 2,
+      "rejected_fake_free": 15,
+      "duplicates_skipped": 28,
+      "pricing_changes_detected": 0,
+      "sources_succeeded": [
+        "Product Hunt",
+        "Hugging Face",
+        "Hacker News",
+        "GitHub"
+      ],
+      "sources_failed": [
+        "Reddit (0 items)"
+      ],
+      "summary": "Added 2 verified tools; rejected 15 non-free/low-score."
+    },
     {
       "id": 36,
       "run_type": "daily",
@@ -14168,31 +14369,174 @@
         "Reddit (0 items)"
       ],
       "summary": "Added 4 verified tools; rejected 14 non-free/low-score."
-    },
-    {
-      "id": 17,
-      "run_type": "daily",
-      "started_at": "2026-11-18T10:37:29Z",
-      "finished_at": "2026-11-18T10:37:57Z",
-      "status": "success",
-      "candidates_scanned": 68,
-      "new_tools_added": 3,
-      "rejected_fake_free": 15,
-      "duplicates_skipped": 27,
-      "pricing_changes_detected": 0,
-      "sources_succeeded": [
-        "Product Hunt",
-        "Hugging Face",
-        "Hacker News",
-        "GitHub"
-      ],
-      "sources_failed": [
-        "Reddit (0 items)"
-      ],
-      "summary": "Added 3 verified tools; rejected 15 non-free/low-score."
     }
   ],
   "rejected_candidates": [
+    {
+      "id": 413,
+      "canonical_key": "web:depthfield.photo",
+      "name": "DepthField Photo",
+      "url": "https://depthfield.photo/",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Free trial language detected without permanent free tier",
+      "fake_free_flags": [
+        "Free trial language detected without permanent free tier"
+      ],
+      "rejected_at": "2026-12-05T11:05:41Z"
+    },
+    {
+      "id": 412,
+      "canonical_key": "web:producthunt.com/products/daymoon",
+      "name": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:40Z"
+    },
+    {
+      "id": 411,
+      "canonical_key": "web:producthunt.com/products/google",
+      "name": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:39Z"
+    },
+    {
+      "id": 409,
+      "canonical_key": "web:producthunt.com/products/qa-tech",
+      "name": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:37Z"
+    },
+    {
+      "id": 410,
+      "canonical_key": "web:producthunt.com/products/mozilla-ai",
+      "name": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:37Z"
+    },
+    {
+      "id": 407,
+      "canonical_key": "web:producthunt.com/products/glen",
+      "name": "Glen",
+      "url": "https://www.producthunt.com/products/glen",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:36Z"
+    },
+    {
+      "id": 408,
+      "canonical_key": "web:producthunt.com/products/notchone",
+      "name": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:36Z"
+    },
+    {
+      "id": 406,
+      "canonical_key": "web:producthunt.com/products/pictory",
+      "name": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:33Z"
+    },
+    {
+      "id": 405,
+      "canonical_key": "web:producthunt.com/products/soduwork",
+      "name": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:32Z"
+    },
+    {
+      "id": 403,
+      "canonical_key": "web:producthunt.com/products/writer-mode",
+      "name": "Writer Mode",
+      "url": "https://www.producthunt.com/products/writer-mode",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:31Z"
+    },
+    {
+      "id": 404,
+      "canonical_key": "web:producthunt.com/products/zeniscan",
+      "name": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:31Z"
+    },
+    {
+      "id": 402,
+      "canonical_key": "web:producthunt.com/products/notion",
+      "name": "Notion Notetaker",
+      "url": "https://www.producthunt.com/products/notion",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:28Z"
+    },
+    {
+      "id": 400,
+      "canonical_key": "web:producthunt.com/products/excalideo",
+      "name": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:27Z"
+    },
+    {
+      "id": 401,
+      "canonical_key": "web:producthunt.com/products/rootkey-mcp",
+      "name": "ROOTKey MCP",
+      "url": "https://www.producthunt.com/products/rootkey-mcp",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:27Z"
+    },
+    {
+      "id": 399,
+      "canonical_key": "web:producthunt.com/products/toat",
+      "name": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-05T11:05:26Z"
+    },
     {
       "id": 398,
       "canonical_key": "web:producthunt.com/products/voxfusion",
@@ -14467,171 +14811,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-03T00:59:11Z"
-    },
-    {
-      "id": 372,
-      "canonical_key": "web:producthunt.com/products/hobcrew",
-      "name": "HobCrew",
-      "url": "https://www.producthunt.com/products/hobcrew",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-03T00:59:10Z"
-    },
-    {
-      "id": 373,
-      "canonical_key": "web:producthunt.com/products/wellows-3",
-      "name": "Wellows 2.0",
-      "url": "https://www.producthunt.com/products/wellows-3",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-03T00:59:10Z"
-    },
-    {
-      "id": 371,
-      "canonical_key": "web:producthunt.com/products/landbase",
-      "name": "Landbase",
-      "url": "https://www.producthunt.com/products/landbase",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-03T00:59:09Z"
-    },
-    {
-      "id": 370,
-      "canonical_key": "web:noelist.com",
-      "name": "Noelist",
-      "url": "https://www.noelist.com",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:57Z"
-    },
-    {
-      "id": 369,
-      "canonical_key": "web:producthunt.com/products/dripraven",
-      "name": "DripRaven",
-      "url": "https://www.producthunt.com/products/dripraven",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:54Z"
-    },
-    {
-      "id": 368,
-      "canonical_key": "web:producthunt.com/products/tally-15",
-      "name": "Tally",
-      "url": "https://www.producthunt.com/products/tally-15",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:53Z"
-    },
-    {
-      "id": 367,
-      "canonical_key": "web:producthunt.com/products/aws-quick-docs-sheets-slides",
-      "name": "AWS Quick Docs, Sheets & Slides",
-      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:52Z"
-    },
-    {
-      "id": 366,
-      "canonical_key": "web:producthunt.com/products/quickvoc",
-      "name": "QuickVOC",
-      "url": "https://www.producthunt.com/products/quickvoc",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:51Z"
-    },
-    {
-      "id": 364,
-      "canonical_key": "web:producthunt.com/products/dear-santa-2",
-      "name": "Dear Santa",
-      "url": "https://www.producthunt.com/products/dear-santa-2",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:50Z"
-    },
-    {
-      "id": 365,
-      "canonical_key": "web:producthunt.com/products/human-6",
-      "name": "Human+",
-      "url": "https://www.producthunt.com/products/human-6",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:50Z"
-    },
-    {
-      "id": 363,
-      "canonical_key": "web:producthunt.com/products/responsly-ai",
-      "name": "Responsly AI",
-      "url": "https://www.producthunt.com/products/responsly-ai",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:47Z"
-    },
-    {
-      "id": 361,
-      "canonical_key": "web:producthunt.com/products/browser-layer",
-      "name": "Browser Layer",
-      "url": "https://www.producthunt.com/products/browser-layer",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:46Z"
-    },
-    {
-      "id": 362,
-      "canonical_key": "web:producthunt.com/products/besydr",
-      "name": "Besydr",
-      "url": "https://www.producthunt.com/products/besydr",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:46Z"
-    },
-    {
-      "id": 360,
-      "canonical_key": "web:producthunt.com/products/capacitor-shared-mem-for-coding-agents",
-      "name": "KCAP Desktop App",
-      "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:45Z"
-    },
-    {
-      "id": 359,
-      "canonical_key": "web:producthunt.com/products/recpix",
-      "name": "RecPix",
-      "url": "https://www.producthunt.com/products/recpix",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-01T19:49:42Z"
     }
   ],
   "weekly_reports": [
