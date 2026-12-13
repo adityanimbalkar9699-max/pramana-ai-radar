@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T16:33:36Z",
+  "generated_at": "2026-12-13T18:13:15Z",
   "stats": {
-    "total_tools": 155,
-    "genuinely_free": 155,
+    "total_tools": 156,
+    "genuinely_free": 156,
     "open_source": 103,
-    "free_api_count": 71,
-    "average_score": 86.2
+    "free_api_count": 72,
+    "average_score": 86.1
   },
   "tools": [
     {
@@ -426,7 +426,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.comfy.org/development/overview",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using ComfyUI's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -519,7 +519,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using textgen's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -609,7 +609,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.openwebui.com",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using open-webui's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -894,7 +894,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://github.com/JustVugg/colibri/blob/main/docs/qwen38.md",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using colibri's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -983,7 +983,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://huggingface.co/docs",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using qvac/BotPsy's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -1268,7 +1268,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://github.com/CherryHQ/cherry-studio/blob/main/README.md",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using cherry-studio's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -2286,7 +2286,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Harny's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -5576,7 +5576,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Lawyer with too many GPUs, part 5's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -5757,7 +5757,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Turbotap's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -6215,7 +6215,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Atlas, an open's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -6304,7 +6304,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://floxolab.com/guides/",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using I built an open's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -6749,7 +6749,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Sync MacroFactor CSV to Obsidian for a Local Food Ba's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -6840,7 +6840,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using index-tts's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -6933,7 +6933,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Lintsure's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -7670,7 +7670,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://huggingface.co/docs",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Qwen3.8-27B-pi-adapted's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -8573,7 +8573,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Openspot's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -8662,7 +8662,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-29",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Dez's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -11720,6 +11720,94 @@
       "free_quota_cadence": "Unlimited"
     },
     {
+      "id": 156,
+      "canonical_key": "web:trypointy.online",
+      "name": "Pointy",
+      "official_website": "https://trypointy.online/",
+      "category": "AI and Machine Learning",
+      "subcategory": "RAG and vector databases",
+      "short_description": "Show HN: Pointy – Point at anything on your Mac and ask your GPT or Claude",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: Pointy – Point at anything on your Mac and ask your GPT or Claude."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Generous Free Tier; delivers strong rag and vector databases utility with Free API workflow support.",
+      "free_plan_details": "Verified Generous Free Tier via official site/pricing signals ($0).",
+      "free_usage_limits": "UNKNOWN",
+      "credit_card_required": "No",
+      "registration_required": "Yes",
+      "open_source_status": "Closed Source / Free Service",
+      "github_repository": "",
+      "supported_os": [
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "Free API",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Verify rate limits on official docs before heavy hackathon traffic."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-13",
+      "official_documentation": "UNKNOWN",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Pointy's Generous Free Tier.",
+      "free_tier_type": "Generous Free Tier",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 80.0,
+      "score_breakdown": {
+        "free_functionality": 20.0,
+        "practical_usefulness": 14.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 8.5,
+        "performance": 9.0,
+        "documentation": 2.0,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 80.0,
+        "explanation": "Score 80.0/100 — Free(20.0/25) + Usefulness(14.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(8.5/10) + Perf(9.0/10) + Docs(2.0/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate Pointy into your creative & multimodal ai stack on Windows 11. Runs in Windows 11 browser; compute handled on free cloud tier. Use its generous free tier access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Browser)",
+        "cloud_usage_necessary": "Yes",
+        "hardware_fit_notes": "Runs in Windows 11 browser; compute handled on free cloud tier.",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=50879007",
+        "https://astute-hummingbird-115.eu-west-1.convex.site/get?src=pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 1,
+      "license_name": "Proprietary",
+      "discovery_date": "2026-12-13",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-13T18:12:54Z",
+      "updated_at": "2026-12-13T18:12:54Z",
+      "direct_app_url": "https://trypointy.online/",
+      "pricing_url": "https://astute-hummingbird-115.eu-west-1.convex.site/get?src=pricing",
+      "web_only": true,
+      "free_quota_cadence": "Monthly Reset"
+    },
+    {
       "id": 26,
       "canonical_key": "web:huggingface.co/spaces/kwai-kolors/kolors-virtual-try-on",
       "name": "Kolors-Virtual-Try-On",
@@ -12546,7 +12634,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-11-28",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Build a portfolio-grade ai model hosting module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Completely Free",
@@ -12635,7 +12723,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-28",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "https://elevenlabs.io/docs/overview/intro",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using ElevenLabs's Generous Free Tier.",
       "free_tier_type": "Generous Free Tier",
@@ -12903,7 +12991,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-11-28",
+      "last_verification_date": "2026-12-13",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using A free browser backgammon club, gnubg's net under th's Freemium Useful Free.",
       "free_tier_type": "Freemium Useful Free",
@@ -14114,6 +14202,18 @@
     }
   ],
   "pricing_history": [
+    {
+      "id": 160,
+      "canonical_key": "web:trypointy.online",
+      "tool_name": "Pointy",
+      "old_free_plan": "",
+      "new_free_plan": "Verified Generous Free Tier via official site/pricing signals ($0).",
+      "old_limits": "",
+      "new_limits": "UNKNOWN",
+      "change_type": "initial",
+      "source_url": "https://trypointy.online/",
+      "detected_at": "2026-12-13T18:12:54Z"
+    },
     {
       "id": 159,
       "canonical_key": "gh:commonplace-technologies/kernel",
@@ -15541,21 +15641,53 @@
       "change_type": "initial",
       "source_url": "https://github.com/alex0ptr/aigude",
       "detected_at": "2026-11-12T10:44:57Z"
-    },
-    {
-      "id": 40,
-      "canonical_key": "gh:guandeh17/self-forcing",
-      "tool_name": "I'm releasing a Local World Model Ive been build",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://huggingface.co/lucidml/gta",
-      "detected_at": "2026-11-12T10:42:52Z"
     }
   ],
   "discovery_runs": [
+    {
+      "id": 49,
+      "run_type": "weekly",
+      "started_at": "2026-12-13T18:12:59Z",
+      "finished_at": "2026-12-13T18:13:15Z",
+      "status": "success",
+      "candidates_scanned": 68,
+      "new_tools_added": 1,
+      "rejected_fake_free": 22,
+      "duplicates_skipped": 45,
+      "pricing_changes_detected": 0,
+      "sources_succeeded": [
+        "Product Hunt",
+        "Hugging Face",
+        "Hacker News",
+        "GitHub"
+      ],
+      "sources_failed": [
+        "Reddit (0 items)"
+      ],
+      "summary": "Weekly report 2026-W50 generated with Top 10 rankings & PDF/CSV/XLSX."
+    },
+    {
+      "id": 48,
+      "run_type": "daily",
+      "started_at": "2026-12-13T18:12:34Z",
+      "finished_at": "2026-12-13T18:12:59Z",
+      "status": "success",
+      "candidates_scanned": 68,
+      "new_tools_added": 1,
+      "rejected_fake_free": 22,
+      "duplicates_skipped": 45,
+      "pricing_changes_detected": 0,
+      "sources_succeeded": [
+        "Product Hunt",
+        "Hugging Face",
+        "Hacker News",
+        "GitHub"
+      ],
+      "sources_failed": [
+        "Reddit (0 items)"
+      ],
+      "summary": "Added 1 verified tools; rejected 22 non-free/low-score."
+    },
     {
       "id": 47,
       "run_type": "daily",
@@ -15951,53 +16083,53 @@
         "Reddit (0 items)"
       ],
       "summary": "Added 3 verified tools; rejected 15 non-free/low-score."
-    },
-    {
-      "id": 29,
-      "run_type": "daily",
-      "started_at": "2026-11-28T10:47:19Z",
-      "finished_at": "2026-11-28T10:47:42Z",
-      "status": "success",
-      "candidates_scanned": 68,
-      "new_tools_added": 3,
-      "rejected_fake_free": 15,
-      "duplicates_skipped": 29,
-      "pricing_changes_detected": 0,
-      "sources_succeeded": [
-        "Product Hunt",
-        "Hugging Face",
-        "Hacker News",
-        "GitHub"
-      ],
-      "sources_failed": [
-        "Reddit (0 items)"
-      ],
-      "summary": "Added 3 verified tools; rejected 15 non-free/low-score."
-    },
-    {
-      "id": 28,
-      "run_type": "daily",
-      "started_at": "2026-11-27T11:19:17Z",
-      "finished_at": "2026-11-27T11:19:41Z",
-      "status": "success",
-      "candidates_scanned": 68,
-      "new_tools_added": 1,
-      "rejected_fake_free": 17,
-      "duplicates_skipped": 32,
-      "pricing_changes_detected": 0,
-      "sources_succeeded": [
-        "Product Hunt",
-        "Hugging Face",
-        "Hacker News",
-        "GitHub"
-      ],
-      "sources_failed": [
-        "Reddit (0 items)"
-      ],
-      "summary": "Added 1 verified tools; rejected 17 non-free/low-score."
     }
   ],
   "rejected_candidates": [
+    {
+      "id": 42,
+      "canonical_key": "web:lumalabs.ai/dream-machine",
+      "name": "Luma Dream Machine",
+      "url": "https://lumalabs.ai/dream-machine",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:54Z"
+    },
+    {
+      "id": 43,
+      "canonical_key": "web:perplexity.ai",
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:54Z"
+    },
+    {
+      "id": 40,
+      "canonical_key": "web:bolt.new",
+      "name": "Bolt.new",
+      "url": "https://bolt.new",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:53Z"
+    },
+    {
+      "id": 41,
+      "canonical_key": "web:leonardo.ai",
+      "name": "Leonardo AI",
+      "url": "https://leonardo.ai",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:53Z"
+    },
     {
       "id": 413,
       "canonical_key": "web:depthfield.photo",
@@ -16007,7 +16139,40 @@
       "fake_free_flags": [
         "Free trial language detected without permanent free tier"
       ],
-      "rejected_at": "2026-12-13T16:33:30Z"
+      "rejected_at": "2026-12-13T18:12:53Z"
+    },
+    {
+      "id": 38,
+      "canonical_key": "web:canva.com",
+      "name": "Canva Magic Studio",
+      "url": "https://www.canva.com",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:52Z"
+    },
+    {
+      "id": 39,
+      "canonical_key": "web:gamma.app",
+      "name": "Gamma",
+      "url": "https://gamma.app",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:52Z"
+    },
+    {
+      "id": 62,
+      "canonical_key": "web:producthunt.com/products/openai",
+      "name": "Businesses in ChatGPT",
+      "url": "https://www.producthunt.com/products/openai",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:51Z"
     },
     {
       "id": 513,
@@ -16018,7 +16183,150 @@
       "fake_free_flags": [
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
-      "rejected_at": "2026-12-13T16:33:30Z"
+      "rejected_at": "2026-12-13T18:12:51Z"
+    },
+    {
+      "id": 538,
+      "canonical_key": "web:producthunt.com/products/weaver-5",
+      "name": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:51Z"
+    },
+    {
+      "id": 557,
+      "canonical_key": "web:producthunt.com/products/agent-by-tarrasmart",
+      "name": "Agent+ by Tarrasmart",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:49Z"
+    },
+    {
+      "id": 411,
+      "canonical_key": "web:producthunt.com/products/google",
+      "name": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:48Z"
+    },
+    {
+      "id": 548,
+      "canonical_key": "web:producthunt.com/products/treehouse-2",
+      "name": "Treehouse",
+      "url": "https://www.producthunt.com/products/treehouse-2",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:48Z"
+    },
+    {
+      "id": 549,
+      "canonical_key": "web:producthunt.com/products/artifactkit",
+      "name": "ArtifactKit",
+      "url": "https://www.producthunt.com/products/artifactkit",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:47Z"
+    },
+    {
+      "id": 550,
+      "canonical_key": "web:producthunt.com/products/softsync",
+      "name": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:44Z"
+    },
+    {
+      "id": 554,
+      "canonical_key": "web:producthunt.com/products/sitepeel",
+      "name": "Sitepeel",
+      "url": "https://www.producthunt.com/products/sitepeel",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:44Z"
+    },
+    {
+      "id": 556,
+      "canonical_key": "web:producthunt.com/products/free-ai-mastering",
+      "name": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:43Z"
+    },
+    {
+      "id": 551,
+      "canonical_key": "web:producthunt.com/products/brewping",
+      "name": "BrewPing",
+      "url": "https://www.producthunt.com/products/brewping",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:42Z"
+    },
+    {
+      "id": 552,
+      "canonical_key": "web:producthunt.com/products/docsalot-2",
+      "name": "DocsAlot Support Widget",
+      "url": "https://www.producthunt.com/products/docsalot-2",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:39Z"
+    },
+    {
+      "id": 553,
+      "canonical_key": "web:producthunt.com/products/aucert",
+      "name": "Aucert",
+      "url": "https://www.producthunt.com/products/aucert",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:39Z"
+    },
+    {
+      "id": 555,
+      "canonical_key": "web:producthunt.com/products/littlepost",
+      "name": "LittlePost",
+      "url": "https://www.producthunt.com/products/littlepost",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:38Z"
+    },
+    {
+      "id": 559,
+      "canonical_key": "web:producthunt.com/products/localbrief",
+      "name": "LocalBrief",
+      "url": "https://www.producthunt.com/products/localbrief",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-13T18:12:38Z"
     },
     {
       "id": 539,
@@ -16030,149 +16338,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-13T16:33:30Z"
-    },
-    {
-      "id": 538,
-      "canonical_key": "web:producthunt.com/products/weaver-5",
-      "name": "Weaver",
-      "url": "https://www.producthunt.com/products/weaver-5",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:29Z"
-    },
-    {
-      "id": 559,
-      "canonical_key": "web:producthunt.com/products/localbrief",
-      "name": "LocalBrief",
-      "url": "https://www.producthunt.com/products/localbrief",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:28Z"
-    },
-    {
-      "id": 411,
-      "canonical_key": "web:producthunt.com/products/google",
-      "name": "Google Search Console AI Insights",
-      "url": "https://www.producthunt.com/products/google",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:27Z"
-    },
-    {
-      "id": 556,
-      "canonical_key": "web:producthunt.com/products/free-ai-mastering",
-      "name": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:26Z"
-    },
-    {
-      "id": 557,
-      "canonical_key": "web:producthunt.com/products/agent-by-tarrasmart",
-      "name": "Agent+ by Tarrasmart",
-      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:26Z"
-    },
-    {
-      "id": 555,
-      "canonical_key": "web:producthunt.com/products/littlepost",
-      "name": "LittlePost",
-      "url": "https://www.producthunt.com/products/littlepost",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:23Z"
-    },
-    {
-      "id": 553,
-      "canonical_key": "web:producthunt.com/products/aucert",
-      "name": "Aucert",
-      "url": "https://www.producthunt.com/products/aucert",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:22Z"
-    },
-    {
-      "id": 554,
-      "canonical_key": "web:producthunt.com/products/sitepeel",
-      "name": "Sitepeel",
-      "url": "https://www.producthunt.com/products/sitepeel",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:22Z"
-    },
-    {
-      "id": 552,
-      "canonical_key": "web:producthunt.com/products/docsalot-2",
-      "name": "DocsAlot Support Widget",
-      "url": "https://www.producthunt.com/products/docsalot-2",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:21Z"
-    },
-    {
-      "id": 551,
-      "canonical_key": "web:producthunt.com/products/brewping",
-      "name": "BrewPing",
-      "url": "https://www.producthunt.com/products/brewping",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:18Z"
-    },
-    {
-      "id": 549,
-      "canonical_key": "web:producthunt.com/products/artifactkit",
-      "name": "ArtifactKit",
-      "url": "https://www.producthunt.com/products/artifactkit",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:17Z"
-    },
-    {
-      "id": 550,
-      "canonical_key": "web:producthunt.com/products/softsync",
-      "name": "SoftSync",
-      "url": "https://www.producthunt.com/products/softsync",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:17Z"
-    },
-    {
-      "id": 548,
-      "canonical_key": "web:producthunt.com/products/treehouse-2",
-      "name": "Treehouse",
-      "url": "https://www.producthunt.com/products/treehouse-2",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-13T16:33:16Z"
     },
     {
       "id": 519,
@@ -16239,17 +16404,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-12T17:15:01Z"
-    },
-    {
-      "id": 62,
-      "canonical_key": "web:producthunt.com/products/openai",
-      "name": "Businesses in ChatGPT",
-      "url": "https://www.producthunt.com/products/openai",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-12T17:14:57Z"
     },
     {
       "id": 536,
@@ -16371,75 +16525,33 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-11T18:35:58Z"
-    },
-    {
-      "id": 521,
-      "canonical_key": "web:producthunt.com/products/solar-mini-4-5-by-upstage",
-      "name": "Solar Mini 4.5 by Upstage",
-      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-11T18:35:55Z"
-    },
-    {
-      "id": 522,
-      "canonical_key": "web:producthunt.com/products/behavly-2",
-      "name": "Behavly",
-      "url": "https://www.producthunt.com/products/behavly-2",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-11T18:35:55Z"
-    },
-    {
-      "id": 518,
-      "canonical_key": "web:producthunt.com/products/frugl-3",
-      "name": "frugl",
-      "url": "https://www.producthunt.com/products/frugl-3",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-11T18:35:50Z"
-    },
-    {
-      "id": 486,
-      "canonical_key": "web:producthunt.com/products/switch-11",
-      "name": "Switch AI",
-      "url": "https://www.producthunt.com/products/switch-11",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-10T17:11:37Z"
-    },
-    {
-      "id": 510,
-      "canonical_key": "web:producthunt.com/products/arena-5",
-      "name": "AI Race 2026",
-      "url": "https://www.producthunt.com/products/arena-5",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-10T17:11:35Z"
-    },
-    {
-      "id": 507,
-      "canonical_key": "web:producthunt.com/products/bond-12",
-      "name": "Bond",
-      "url": "https://www.producthunt.com/products/bond-12",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-10T17:11:33Z"
     }
   ],
   "weekly_reports": [
+    {
+      "id": 10,
+      "week_label": "2026-W50",
+      "generated_at": "2026-12-13T18:13:14Z",
+      "markdown_path": "/home/runner/work/pramana-ai-radar/pramana-ai-radar/data/weekly_reports/weekly-2026-W50.md",
+      "pdf_path": "/home/runner/work/pramana-ai-radar/pramana-ai-radar/data/weekly_reports/weekly-2026-W50.pdf",
+      "json_path": "/home/runner/work/pramana-ai-radar/pramana-ai-radar/data/weekly_reports/weekly-2026-W50.json",
+      "top_10_keys": [
+        "gh:headroomlabs-ai/headroom",
+        "gh:langgenius/dify",
+        "gh:koala73/worldmonitor",
+        "gh:openmontageinc/openmontage",
+        "gh:comfy-org/comfyui",
+        "gh:oobabooga/textgen",
+        "gh:open-webui/open-webui",
+        "gh:browser-use/browser-use",
+        "gh:cloakhq/cloakbrowser",
+        "gh:justvugg/colibri"
+      ],
+      "highlights": {
+        "total_verified": 156,
+        "new_this_week": 19
+      }
+    },
     {
       "id": 9,
       "week_label": "2026-W49",
