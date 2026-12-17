@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T13:42:20Z",
+  "generated_at": "2026-12-17T08:47:38Z",
   "stats": {
-    "total_tools": 167,
-    "genuinely_free": 167,
-    "open_source": 111,
-    "free_api_count": 77,
+    "total_tools": 169,
+    "genuinely_free": 169,
+    "open_source": 113,
+    "free_api_count": 78,
     "average_score": 86.2
   },
   "tools": [
@@ -1453,7 +1453,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-30",
+      "last_verification_date": "2026-12-17",
       "official_documentation": "https://huggingface.co/docs",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Edge0/Edge0's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -1634,7 +1634,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-30",
+      "last_verification_date": "2026-12-17",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Strata's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -6460,6 +6460,93 @@
       "free_quota_cadence": "UNKNOWN"
     },
     {
+      "id": 168,
+      "canonical_key": "gh:mathnotes-app/opennotes",
+      "name": "OpenNotes",
+      "official_website": "https://github.com/mathnotes-app/OpenNotes",
+      "category": "AI and Machine Learning",
+      "subcategory": "AI evaluation and observability",
+      "short_description": "Show HN: OpenNotes: Open-source handwritten notes and PDF markup for iPad",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: OpenNotes: Open-source handwritten notes and PDF markup for iPad."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai evaluation and observability utility with Local OpenAI-Compatible API workflow support.",
+      "free_plan_details": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 000 minutes",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (Apache-2.0)",
+      "github_repository": "https://github.com/mathnotes-app/OpenNotes",
+      "supported_os": [
+        "Web"
+      ],
+      "api_availability": "Local OpenAI-Compatible API",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-17",
+      "official_documentation": "https://docs.github.com/en",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using OpenNotes's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 88.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 14.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 88.0,
+        "explanation": "Score 88.0/100 — Free(24.0/25) + Usefulness(14.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate OpenNotes into your creative & multimodal ai stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=50920818",
+        "https://github.com/pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 32,
+      "license_name": "Apache-2.0",
+      "discovery_date": "2026-12-17",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-17T08:47:32Z",
+      "updated_at": "2026-12-17T08:47:32Z",
+      "direct_app_url": "https://github.com/mathnotes-app/OpenNotes",
+      "pricing_url": "https://github.com/pricing",
+      "web_only": true,
+      "free_quota_cadence": "Unlimited"
+    },
+    {
       "id": 138,
       "canonical_key": "gh:kiidxatlas/dial",
       "name": "Dial AI Coding Agent",
@@ -9127,7 +9214,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-30",
+      "last_verification_date": "2026-12-17",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Musset, open's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -9571,7 +9658,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-30",
+      "last_verification_date": "2026-12-17",
       "official_documentation": "https://github.com/webadderallorg/Recordly/blob/main/README.md",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Recordly's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -9665,7 +9752,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-11-30",
+      "last_verification_date": "2026-12-17",
       "official_documentation": "https://losslesscut.app/docs",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using lossless-cut's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -10537,6 +10624,101 @@
       "pricing_url": "https://v0.app/pricing",
       "web_only": true,
       "free_quota_cadence": "Starter Credits"
+    },
+    {
+      "id": 169,
+      "canonical_key": "gh:ace-music/ace-music-v1-flash",
+      "name": "ACE-Music-V1-Flash",
+      "official_website": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "category": "Audio and Voice",
+      "subcategory": "Text-to-speech",
+      "short_description": "Trending open-weights model (ACE-Music/ACE-Music-V1-Flash) for text-to-audio; 7,849 downloads.",
+      "main_capabilities": [
+        "Ace Music",
+        "Safetensors",
+        "Music",
+        "Music Generation"
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong text-to-speech utility with direct workflow support.",
+      "free_plan_details": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 10 minutes",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (Apache-2.0)",
+      "github_repository": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "supported_os": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-17",
+      "official_documentation": "https://huggingface.co/docs",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using ACE-Music-V1-Flash's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 84.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 12.0,
+        "reliability": 12.5,
+        "student_value": 12.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 84.0,
+        "explanation": "Score 84.0/100 — Free(24.0/25) + Usefulness(12.0/20) + Reliability(12.5/15) + Student(12.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate ACE-Music-V1-Flash into your creative & multimodal ai stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation",
+          "Python"
+        ],
+        "helps_ai_engineering_career": false,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "https://huggingface.co/pricing"
+      ],
+      "tags": [
+        "ace-music",
+        "safetensors",
+        "music",
+        "music-generation",
+        "song-generation",
+        "audio",
+        "creative & multimodal ai"
+      ],
+      "stars": 3582,
+      "license_name": "Apache-2.0",
+      "discovery_date": "2026-12-17",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-17T08:47:32Z",
+      "updated_at": "2026-12-17T08:47:32Z",
+      "direct_app_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "pricing_url": "https://huggingface.co/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
     },
     {
       "id": 166,
@@ -15209,6 +15391,30 @@
   ],
   "pricing_history": [
     {
+      "id": 173,
+      "canonical_key": "gh:ace-music/ace-music-v1-flash",
+      "tool_name": "ACE-Music-V1-Flash",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 10 minutes",
+      "change_type": "initial",
+      "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "detected_at": "2026-12-17T08:47:32Z"
+    },
+    {
+      "id": 172,
+      "canonical_key": "gh:mathnotes-app/opennotes",
+      "tool_name": "OpenNotes",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 000 minutes",
+      "change_type": "initial",
+      "source_url": "https://github.com/mathnotes-app/OpenNotes",
+      "detected_at": "2026-12-17T08:47:32Z"
+    },
+    {
       "id": 171,
       "canonical_key": "gh:raphaelsalaja/pond",
       "tool_name": "Pond, A local",
@@ -16623,33 +16829,31 @@
       "change_type": "initial",
       "source_url": "https://pika.art/",
       "detected_at": "2026-11-12T17:31:58Z"
-    },
-    {
-      "id": 53,
-      "canonical_key": "web:clipchamp.com/en",
-      "tool_name": "Clipchamp",
-      "old_free_plan": "",
-      "new_free_plan": "Verified Generous Free Tier via official site/pricing signals (free plan).",
-      "old_limits": "",
-      "new_limits": "Free unlimited 1080p browser video editing, auto-captions, and basic stock/TTS.",
-      "change_type": "initial",
-      "source_url": "https://clipchamp.com/en/",
-      "detected_at": "2026-11-12T17:31:58Z"
-    },
-    {
-      "id": 52,
-      "canonical_key": "web:suno.com",
-      "tool_name": "Suno",
-      "old_free_plan": "",
-      "new_free_plan": "Verified Generous Free Tier via official site/pricing signals (free forever, free plan, $0).",
-      "old_limits": "",
-      "new_limits": "50 free music credits resetting daily (~10 songs/day; no credit card).",
-      "change_type": "initial",
-      "source_url": "https://suno.com/",
-      "detected_at": "2026-11-12T17:31:58Z"
     }
   ],
   "discovery_runs": [
+    {
+      "id": 53,
+      "run_type": "daily",
+      "started_at": "2026-12-17T08:47:13Z",
+      "finished_at": "2026-12-17T08:47:38Z",
+      "status": "success",
+      "candidates_scanned": 68,
+      "new_tools_added": 2,
+      "rejected_fake_free": 16,
+      "duplicates_skipped": 42,
+      "pricing_changes_detected": 0,
+      "sources_succeeded": [
+        "Product Hunt",
+        "Hugging Face",
+        "Hacker News",
+        "GitHub"
+      ],
+      "sources_failed": [
+        "Reddit (0 items)"
+      ],
+      "summary": "Added 2 verified tools; rejected 16 non-free/low-score."
+    },
     {
       "id": 52,
       "run_type": "daily",
@@ -17067,31 +17271,185 @@
         "Reddit (0 items)"
       ],
       "summary": "Added 3 verified tools; rejected 15 non-free/low-score."
-    },
-    {
-      "id": 33,
-      "run_type": "daily",
-      "started_at": "2026-11-30T12:09:09Z",
-      "finished_at": "2026-11-30T12:09:32Z",
-      "status": "success",
-      "candidates_scanned": 68,
-      "new_tools_added": 2,
-      "rejected_fake_free": 16,
-      "duplicates_skipped": 37,
-      "pricing_changes_detected": 0,
-      "sources_succeeded": [
-        "Product Hunt",
-        "Hugging Face",
-        "Hacker News",
-        "GitHub"
-      ],
-      "sources_failed": [
-        "Reddit (0 items)"
-      ],
-      "summary": "Added 2 verified tools; rejected 16 non-free/low-score."
     }
   ],
   "rejected_candidates": [
+    {
+      "id": 513,
+      "canonical_key": "web:seek.rent",
+      "name": "Mapping official rent data for the US and globally,",
+      "url": "https://seek.rent",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:32Z"
+    },
+    {
+      "id": 600,
+      "canonical_key": "web:substrate.gliph.sh",
+      "name": "Substrate, have your testers talk to your local agent",
+      "url": "https://substrate.gliph.sh",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:32Z"
+    },
+    {
+      "id": 487,
+      "canonical_key": "web:producthunt.com/products/motionmallow",
+      "name": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:30Z"
+    },
+    {
+      "id": 618,
+      "canonical_key": "web:producthunt.com/products/solid-labs",
+      "name": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:30Z"
+    },
+    {
+      "id": 617,
+      "canonical_key": "web:producthunt.com/products/loosn",
+      "name": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:28Z"
+    },
+    {
+      "id": 615,
+      "canonical_key": "web:producthunt.com/products/gleap",
+      "name": "Gleap 2",
+      "url": "https://www.producthunt.com/products/gleap",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:27Z"
+    },
+    {
+      "id": 625,
+      "canonical_key": "web:producthunt.com/products/aidesigner",
+      "name": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:27Z"
+    },
+    {
+      "id": 623,
+      "canonical_key": "web:producthunt.com/products/tempo-labs",
+      "name": "Tempo",
+      "url": "https://www.producthunt.com/products/tempo-labs",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:26Z"
+    },
+    {
+      "id": 619,
+      "canonical_key": "web:producthunt.com/products/superset-5",
+      "name": "Paradev Cloud",
+      "url": "https://www.producthunt.com/products/superset-5",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:23Z"
+    },
+    {
+      "id": 409,
+      "canonical_key": "web:producthunt.com/products/qa-tech",
+      "name": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:22Z"
+    },
+    {
+      "id": 635,
+      "canonical_key": "web:producthunt.com/products/evalrouter-by-kimpton-2",
+      "name": "EvalRouter by Kimpton",
+      "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:22Z"
+    },
+    {
+      "id": 633,
+      "canonical_key": "web:producthunt.com/products/hermes-4",
+      "name": "Hermes Mobile",
+      "url": "https://www.producthunt.com/products/hermes-4",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:21Z"
+    },
+    {
+      "id": 631,
+      "canonical_key": "web:producthunt.com/products/mailspring",
+      "name": "Mailspring 2.0",
+      "url": "https://www.producthunt.com/products/mailspring",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:18Z"
+    },
+    {
+      "id": 632,
+      "canonical_key": "web:producthunt.com/products/ateve",
+      "name": "Ateve",
+      "url": "https://www.producthunt.com/products/ateve",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:18Z"
+    },
+    {
+      "id": 630,
+      "canonical_key": "web:producthunt.com/products/vocci",
+      "name": "Vocci",
+      "url": "https://www.producthunt.com/products/vocci",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:17Z"
+    },
+    {
+      "id": 629,
+      "canonical_key": "web:producthunt.com/products/clueso",
+      "name": "Clueso AI",
+      "url": "https://www.producthunt.com/products/clueso",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-17T08:47:16Z"
+    },
     {
       "id": 612,
       "canonical_key": "web:producthunt.com/products/aglit-ai",
@@ -17137,28 +17495,6 @@
       "rejected_at": "2026-12-16T13:42:06Z"
     },
     {
-      "id": 625,
-      "canonical_key": "web:producthunt.com/products/aidesigner",
-      "name": "AIDesigner Desktop",
-      "url": "https://www.producthunt.com/products/aidesigner",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:42:06Z"
-    },
-    {
-      "id": 623,
-      "canonical_key": "web:producthunt.com/products/tempo-labs",
-      "name": "Tempo",
-      "url": "https://www.producthunt.com/products/tempo-labs",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:42:05Z"
-    },
-    {
       "id": 621,
       "canonical_key": "web:producthunt.com/products/zots",
       "name": "Zots",
@@ -17179,61 +17515,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-16T13:42:02Z"
-    },
-    {
-      "id": 487,
-      "canonical_key": "web:producthunt.com/products/motionmallow",
-      "name": "Motionmallow",
-      "url": "https://www.producthunt.com/products/motionmallow",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:42:01Z"
-    },
-    {
-      "id": 619,
-      "canonical_key": "web:producthunt.com/products/superset-5",
-      "name": "Paradev Cloud",
-      "url": "https://www.producthunt.com/products/superset-5",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:42:00Z"
-    },
-    {
-      "id": 617,
-      "canonical_key": "web:producthunt.com/products/loosn",
-      "name": "Loosn",
-      "url": "https://www.producthunt.com/products/loosn",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:41:57Z"
-    },
-    {
-      "id": 618,
-      "canonical_key": "web:producthunt.com/products/solid-labs",
-      "name": "Solid Labs",
-      "url": "https://www.producthunt.com/products/solid-labs",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:41:57Z"
-    },
-    {
-      "id": 615,
-      "canonical_key": "web:producthunt.com/products/gleap",
-      "name": "Gleap 2",
-      "url": "https://www.producthunt.com/products/gleap",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-16T13:41:56Z"
     },
     {
       "id": 616,
@@ -17390,17 +17671,6 @@
       "rejected_at": "2026-12-15T22:02:23Z"
     },
     {
-      "id": 600,
-      "canonical_key": "web:substrate.gliph.sh",
-      "name": "Substrate, have your testers talk to your local agent",
-      "url": "https://substrate.gliph.sh",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:29Z"
-    },
-    {
       "id": 598,
       "canonical_key": "web:producthunt.com/products/instinct-3",
       "name": "Instinct app",
@@ -17443,94 +17713,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-14T17:55:24Z"
-    },
-    {
-      "id": 596,
-      "canonical_key": "web:producthunt.com/products/reply-io",
-      "name": "Jason AI GTM Harness",
-      "url": "https://www.producthunt.com/products/reply-io",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:24Z"
-    },
-    {
-      "id": 594,
-      "canonical_key": "web:producthunt.com/products/lumier",
-      "name": "Lumier",
-      "url": "https://www.producthunt.com/products/lumier",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:23Z"
-    },
-    {
-      "id": 592,
-      "canonical_key": "web:producthunt.com/products/alrighty",
-      "name": "Alrighty",
-      "url": "https://www.producthunt.com/products/alrighty",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:20Z"
-    },
-    {
-      "id": 593,
-      "canonical_key": "web:producthunt.com/products/ralio",
-      "name": "Ralio",
-      "url": "https://www.producthunt.com/products/ralio",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:20Z"
-    },
-    {
-      "id": 591,
-      "canonical_key": "web:producthunt.com/products/pixverse",
-      "name": "PixVerse V7",
-      "url": "https://www.producthunt.com/products/pixverse",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:19Z"
-    },
-    {
-      "id": 590,
-      "canonical_key": "web:producthunt.com/products/filament-3",
-      "name": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:18Z"
-    },
-    {
-      "id": 588,
-      "canonical_key": "web:producthunt.com/products/brandy-6",
-      "name": "Brandy",
-      "url": "https://www.producthunt.com/products/brandy-6",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:15Z"
-    },
-    {
-      "id": 589,
-      "canonical_key": "web:producthunt.com/products/voyager-8",
-      "name": "Voyager",
-      "url": "https://www.producthunt.com/products/voyager-8",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-14T17:55:15Z"
     }
   ],
   "weekly_reports": [
