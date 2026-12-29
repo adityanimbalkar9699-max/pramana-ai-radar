@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T10:15:01Z",
+  "generated_at": "2026-12-29T09:55:46Z",
   "stats": {
-    "total_tools": 205,
-    "genuinely_free": 205,
-    "open_source": 141,
-    "free_api_count": 97,
+    "total_tools": 209,
+    "genuinely_free": 209,
+    "open_source": 145,
+    "free_api_count": 99,
     "average_score": 86.5
   },
   "tools": [
@@ -6762,6 +6762,97 @@
       "free_quota_cadence": "UNKNOWN"
     },
     {
+      "id": 206,
+      "canonical_key": "gh:spidertox-labs/antitox-vscode-extension",
+      "name": "AntiTox Code VS Code extension is live",
+      "official_website": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+      "category": "AI and Machine Learning",
+      "subcategory": "AI evaluation and observability",
+      "short_description": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai evaluation and observability utility with direct workflow support.",
+      "free_plan_details": "Open-source (GPL-3.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 000 minutes",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (GPL-3.0)",
+      "github_repository": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+      "supported_os": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-29",
+      "official_documentation": "https://docs.github.com/en",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using AntiTox Code VS Code extension is live's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 89.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 15.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 89.0,
+        "explanation": "Score 89.0/100 — Free(24.0/25) + Usefulness(15.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate AntiTox Code VS Code extension is live into your agentic ai & multi-agent systems stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multi-Agent Orchestration",
+          "Tool Calling & MCP",
+          "Autonomous Workflows"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Agentic AI & Multi-Agent Systems"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=51098777",
+        "https://github.com/pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "agentic ai & multi-agent systems"
+      ],
+      "stars": 0,
+      "license_name": "GPL-3.0",
+      "discovery_date": "2026-12-29",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-29T09:55:40Z",
+      "updated_at": "2026-12-29T09:55:40Z",
+      "direct_app_url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+      "pricing_url": "https://github.com/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
+    },
+    {
       "id": 204,
       "canonical_key": "gh:rebalhassan/hamnava",
       "name": "An open",
@@ -8408,6 +8499,192 @@
       "pricing_url": "https://huggingface.co/lucidml/gta",
       "web_only": false,
       "free_quota_cadence": "UNKNOWN"
+    },
+    {
+      "id": 207,
+      "canonical_key": "gh:fermionresearch/collider",
+      "name": "Neutrino-2",
+      "official_website": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "category": "AI and Machine Learning",
+      "subcategory": "Open-source AI models",
+      "short_description": "Trending open-weights model (FermionResearch/Neutrino-2) for text-generation; 14,797 downloads.",
+      "main_capabilities": [
+        "Neutrino2",
+        "Neutrino 2",
+        "Fermion Research",
+        "Reasoning"
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong open-source ai models utility with Free API workflow support.",
+      "free_plan_details": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 32,768 tokens",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (Apache-2.0)",
+      "github_repository": "https://github.com/fermionresearch/collider",
+      "supported_os": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "Free API",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-29",
+      "official_documentation": "https://huggingface.co/docs",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Neutrino-2's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 88.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 14.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 88.0,
+        "explanation": "Score 88.0/100 — Free(24.0/25) + Usefulness(14.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate Neutrino-2 into your creative & multimodal ai stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation",
+          "Python"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://huggingface.co/FermionResearch/Neutrino-2",
+        "https://huggingface.co/pricing"
+      ],
+      "tags": [
+        "neutrino2",
+        "neutrino-2",
+        "fermion-research",
+        "reasoning",
+        "looped",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 60,
+      "license_name": "Apache-2.0",
+      "discovery_date": "2026-12-29",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-29T09:55:40Z",
+      "updated_at": "2026-12-29T09:55:40Z",
+      "direct_app_url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "pricing_url": "https://huggingface.co/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
+    },
+    {
+      "id": 208,
+      "canonical_key": "gh:giulioea/diodebug-core",
+      "name": "DiodeBug",
+      "official_website": "https://github.com/giulioea/DiodeBug-core",
+      "category": "AI and Machine Learning",
+      "subcategory": "Free LLM APIs",
+      "short_description": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong free llm apis utility with Local OpenAI-Compatible API workflow support.",
+      "free_plan_details": "Open-source (AGPL-3.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 000 minutes",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (AGPL-3.0)",
+      "github_repository": "https://github.com/giulioea/DiodeBug-core",
+      "supported_os": [
+        "Linux",
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "Local OpenAI-Compatible API",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-29",
+      "official_documentation": "https://docs.github.com/en",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using DiodeBug's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 88.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 14.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 88.0,
+        "explanation": "Score 88.0/100 — Free(24.0/25) + Usefulness(14.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate DiodeBug into your creative & multimodal ai stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation",
+          "Python"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=51085231",
+        "https://github.com/pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 2,
+      "license_name": "AGPL-3.0",
+      "discovery_date": "2026-12-29",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-29T09:55:40Z",
+      "updated_at": "2026-12-29T09:55:40Z",
+      "direct_app_url": "https://github.com/giulioea/DiodeBug-core",
+      "pricing_url": "https://github.com/pricing",
+      "web_only": true,
+      "free_quota_cadence": "Unlimited"
     },
     {
       "id": 176,
@@ -10721,7 +10998,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-12-11",
+      "last_verification_date": "2026-12-29",
       "official_documentation": "https://getalesia.com/en/claude-code-security",
       "best_student_use_case": "Build a portfolio-grade ai agents and agent frameworks module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Generous Free Tier",
@@ -11608,7 +11885,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-12-11",
+      "last_verification_date": "2026-12-29",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using We replaced our time tracking SaaS with a Git reposi's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -12695,7 +12972,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-12-11",
+      "last_verification_date": "2026-12-29",
       "official_documentation": "https://huggingface.co/docs",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Clover 2's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -16057,7 +16334,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-12-11",
+      "last_verification_date": "2026-12-29",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Build a portfolio-grade ai model hosting module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Completely Free",
@@ -16145,7 +16422,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-12-11",
+      "last_verification_date": "2026-12-29",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Build a portfolio-grade ai model hosting module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Completely Free",
@@ -17181,6 +17458,94 @@
       "pricing_url": "https://www.vaticin.ai/",
       "web_only": false,
       "free_quota_cadence": "Starter Credits"
+    },
+    {
+      "id": 209,
+      "canonical_key": "gh:pradyunsg/furo",
+      "name": "Hen",
+      "official_website": "https://henlang.github.io/Manual/",
+      "category": "Image and Design",
+      "subcategory": "UI/UX design",
+      "short_description": "Show HN: Hen – Modern, Safe, System Programming Language",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: Hen – Modern, Safe, System Programming Language."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ui/ux design utility with direct workflow support.",
+      "free_plan_details": "Open-source (MIT) — free for local & commercial/student use.",
+      "free_usage_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "credit_card_required": "No",
+      "registration_required": "Optional",
+      "open_source_status": "Open Source (MIT)",
+      "github_repository": "https://github.com/pradyunsg/furo",
+      "supported_os": [
+        "UNKNOWN"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "UNKNOWN",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "UNKNOWN",
+      "last_verification_date": "2026-12-29",
+      "official_documentation": "UNKNOWN",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Hen's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 76.5,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 11.0,
+        "reliability": 12.5,
+        "student_value": 12.0,
+        "ease_of_use": 8.0,
+        "performance": 7.0,
+        "documentation": 2.0,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 76.5,
+        "explanation": "Score 76.5/100 — Free(24.0/25) + Usefulness(11.0/20) + Reliability(12.5/15) + Student(12.0/15) + Ease(8.0/10) + Perf(7.0/10) + Docs(2.0/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate Hen into your creative & multimodal ai stack on Windows 11. Verify local Windows 11 / VRAM requirements in official docs. Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation"
+        ],
+        "helps_ai_engineering_career": false,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "UNKNOWN",
+        "cloud_usage_necessary": "UNKNOWN",
+        "hardware_fit_notes": "Verify local Windows 11 / VRAM requirements in official docs.",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=51093337",
+        "https://henlang.github.io/Manual/"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "image",
+        "creative & multimodal ai"
+      ],
+      "stars": 3665,
+      "license_name": "MIT",
+      "discovery_date": "2026-12-29",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-29T09:55:40Z",
+      "updated_at": "2026-12-29T09:55:40Z",
+      "direct_app_url": "https://henlang.github.io/Manual/",
+      "pricing_url": "https://henlang.github.io/Manual/",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
     },
     {
       "id": 116,
@@ -18698,6 +19063,54 @@
   ],
   "pricing_history": [
     {
+      "id": 213,
+      "canonical_key": "gh:pradyunsg/furo",
+      "tool_name": "Hen",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (MIT) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "change_type": "initial",
+      "source_url": "https://henlang.github.io/Manual/",
+      "detected_at": "2026-12-29T09:55:40Z"
+    },
+    {
+      "id": 212,
+      "canonical_key": "gh:giulioea/diodebug-core",
+      "tool_name": "DiodeBug",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (AGPL-3.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 000 minutes",
+      "change_type": "initial",
+      "source_url": "https://github.com/giulioea/DiodeBug-core",
+      "detected_at": "2026-12-29T09:55:40Z"
+    },
+    {
+      "id": 211,
+      "canonical_key": "gh:fermionresearch/collider",
+      "tool_name": "Neutrino-2",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 32,768 tokens",
+      "change_type": "initial",
+      "source_url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "detected_at": "2026-12-29T09:55:40Z"
+    },
+    {
+      "id": 210,
+      "canonical_key": "gh:spidertox-labs/antitox-vscode-extension",
+      "tool_name": "AntiTox Code VS Code extension is live",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (GPL-3.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 000 minutes",
+      "change_type": "initial",
+      "source_url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+      "detected_at": "2026-12-29T09:55:40Z"
+    },
+    {
       "id": 209,
       "canonical_key": "gh:dkaraush/tinyasr",
       "tool_name": "TinyASR",
@@ -20088,57 +20501,31 @@
       "change_type": "initial",
       "source_url": "https://github.com/obra/superpowers",
       "detected_at": "2026-11-22T11:47:59Z"
-    },
-    {
-      "id": 93,
-      "canonical_key": "gh:dietrichgebert/ponytail",
-      "tool_name": "ponytail",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (MIT) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://ponytail.dev/",
-      "detected_at": "2026-11-22T11:47:59Z"
-    },
-    {
-      "id": 92,
-      "canonical_key": "gh:langgenius/dify",
-      "tool_name": "dify",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (Source Available / Custom License) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://dify.ai/",
-      "detected_at": "2026-11-22T11:47:59Z"
-    },
-    {
-      "id": 91,
-      "canonical_key": "gh:inworld-ai/voice-isolator",
-      "tool_name": "voice-isolator",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Observed free quota: 60 seconds",
-      "change_type": "initial",
-      "source_url": "https://huggingface.co/inworld/voice-isolator",
-      "detected_at": "2026-11-22T10:10:30Z"
-    },
-    {
-      "id": 90,
-      "canonical_key": "gh:systran/faster-whisper",
-      "tool_name": "faster-whisper",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (MIT) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Observed free quota: 13 minutes; 2 seconds; 000 minutes",
-      "change_type": "initial",
-      "source_url": "https://github.com/SYSTRAN/faster-whisper",
-      "detected_at": "2026-11-22T10:10:30Z"
     }
   ],
   "discovery_runs": [
+    {
+      "id": 69,
+      "run_type": "daily",
+      "started_at": "2026-12-29T09:55:20Z",
+      "finished_at": "2026-12-29T09:55:46Z",
+      "status": "success",
+      "candidates_scanned": 68,
+      "new_tools_added": 4,
+      "rejected_fake_free": 14,
+      "duplicates_skipped": 38,
+      "pricing_changes_detected": 0,
+      "sources_succeeded": [
+        "Product Hunt",
+        "Hugging Face",
+        "Hacker News",
+        "GitHub"
+      ],
+      "sources_failed": [
+        "Reddit (0 items)"
+      ],
+      "summary": "Added 4 verified tools; rejected 14 non-free/low-score."
+    },
     {
       "id": 68,
       "run_type": "daily",
@@ -20556,31 +20943,163 @@
         "Reddit (0 items)"
       ],
       "summary": "Added 3 verified tools; rejected 15 non-free/low-score."
-    },
-    {
-      "id": 49,
-      "run_type": "weekly",
-      "started_at": "2026-12-13T18:12:59Z",
-      "finished_at": "2026-12-13T18:13:15Z",
-      "status": "success",
-      "candidates_scanned": 68,
-      "new_tools_added": 1,
-      "rejected_fake_free": 22,
-      "duplicates_skipped": 45,
-      "pricing_changes_detected": 0,
-      "sources_succeeded": [
-        "Product Hunt",
-        "Hugging Face",
-        "Hacker News",
-        "GitHub"
-      ],
-      "sources_failed": [
-        "Reddit (0 items)"
-      ],
-      "summary": "Weekly report 2026-W50 generated with Top 10 rankings & PDF/CSV/XLSX."
     }
   ],
   "rejected_candidates": [
+    {
+      "id": 800,
+      "canonical_key": "web:producthunt.com/products/t3-code",
+      "name": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:38Z"
+    },
+    {
+      "id": 661,
+      "canonical_key": "web:producthunt.com/products/elevenlabs",
+      "name": "ElevenLabs Voice Changer v2",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:37Z"
+    },
+    {
+      "id": 838,
+      "canonical_key": "web:producthunt.com/products/conjuro",
+      "name": "Conjuro",
+      "url": "https://www.producthunt.com/products/conjuro",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:35Z"
+    },
+    {
+      "id": 841,
+      "canonical_key": "web:producthunt.com/products/notclass",
+      "name": "NotClass",
+      "url": "https://www.producthunt.com/products/notclass",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:35Z"
+    },
+    {
+      "id": 840,
+      "canonical_key": "web:producthunt.com/products/ai-engineering-from-scratch",
+      "name": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:34Z"
+    },
+    {
+      "id": 836,
+      "canonical_key": "web:producthunt.com/products/gordon-world-model",
+      "name": "World Model for Agentic Commerce",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:33Z"
+    },
+    {
+      "id": 231,
+      "canonical_key": "web:producthunt.com/products/polylane",
+      "name": "Polylane Swarms",
+      "url": "https://www.producthunt.com/products/polylane",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:30Z"
+    },
+    {
+      "id": 837,
+      "canonical_key": "web:producthunt.com/products/aiwritebook",
+      "name": "AIWriteBook",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:30Z"
+    },
+    {
+      "id": 856,
+      "canonical_key": "web:producthunt.com/products/neuralis",
+      "name": "Neuralis",
+      "url": "https://www.producthunt.com/products/neuralis",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:29Z"
+    },
+    {
+      "id": 857,
+      "canonical_key": "web:producthunt.com/products/nvidia",
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:29Z"
+    },
+    {
+      "id": 855,
+      "canonical_key": "web:producthunt.com/products/roque",
+      "name": "Roque",
+      "url": "https://www.producthunt.com/products/roque",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:26Z"
+    },
+    {
+      "id": 854,
+      "canonical_key": "web:producthunt.com/products/step-3-5-flash",
+      "name": "Step Code",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:25Z"
+    },
+    {
+      "id": 165,
+      "canonical_key": "web:producthunt.com/products/nuko",
+      "name": "Nuko",
+      "url": "https://www.producthunt.com/products/nuko",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:24Z"
+    },
+    {
+      "id": 852,
+      "canonical_key": "web:producthunt.com/products/latte",
+      "name": "Latte",
+      "url": "https://www.producthunt.com/products/latte",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-29T09:55:24Z"
+    },
     {
       "id": 812,
       "canonical_key": "web:hillraisers.milespember.com",
@@ -20659,17 +21178,6 @@
       "rejected_at": "2026-12-28T10:14:52Z"
     },
     {
-      "id": 661,
-      "canonical_key": "web:producthunt.com/products/elevenlabs",
-      "name": "ElevenLabs Voice Changer v2",
-      "url": "https://www.producthunt.com/products/elevenlabs",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:51Z"
-    },
-    {
       "id": 490,
       "canonical_key": "web:producthunt.com/products/canva",
       "name": "Cora by Canva",
@@ -20679,83 +21187,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-28T10:14:48Z"
-    },
-    {
-      "id": 800,
-      "canonical_key": "web:producthunt.com/products/t3-code",
-      "name": "T3 Code v0.1.18",
-      "url": "https://www.producthunt.com/products/t3-code",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:47Z"
-    },
-    {
-      "id": 841,
-      "canonical_key": "web:producthunt.com/products/notclass",
-      "name": "NotClass",
-      "url": "https://www.producthunt.com/products/notclass",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:47Z"
-    },
-    {
-      "id": 840,
-      "canonical_key": "web:producthunt.com/products/ai-engineering-from-scratch",
-      "name": "AI Engineering from Scratch",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:46Z"
-    },
-    {
-      "id": 231,
-      "canonical_key": "web:producthunt.com/products/polylane",
-      "name": "Polylane Swarms",
-      "url": "https://www.producthunt.com/products/polylane",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:43Z"
-    },
-    {
-      "id": 838,
-      "canonical_key": "web:producthunt.com/products/conjuro",
-      "name": "Conjuro",
-      "url": "https://www.producthunt.com/products/conjuro",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:43Z"
-    },
-    {
-      "id": 837,
-      "canonical_key": "web:producthunt.com/products/aiwritebook",
-      "name": "AIWriteBook",
-      "url": "https://www.producthunt.com/products/aiwritebook",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:42Z"
-    },
-    {
-      "id": 836,
-      "canonical_key": "web:producthunt.com/products/gordon-world-model",
-      "name": "World Model for Agentic Commerce",
-      "url": "https://www.producthunt.com/products/gordon-world-model",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-28T10:14:41Z"
     },
     {
       "id": 40,
@@ -20954,72 +21385,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-26T08:57:30Z"
-    },
-    {
-      "id": 747,
-      "canonical_key": "web:producthunt.com/products/bob-6",
-      "name": "Bob",
-      "url": "https://www.producthunt.com/products/bob-6",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-25T09:24:50Z"
-    },
-    {
-      "id": 755,
-      "canonical_key": "web:producthunt.com/products/cherrypick-2",
-      "name": "Cherrypick",
-      "url": "https://www.producthunt.com/products/cherrypick-2",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-25T09:24:50Z"
-    },
-    {
-      "id": 750,
-      "canonical_key": "web:producthunt.com/products/yolearn-voice-tutor",
-      "name": "YoLearn Live Tutor",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-25T09:24:48Z"
-    },
-    {
-      "id": 748,
-      "canonical_key": "web:producthunt.com/products/lelu-ai",
-      "name": "Lelu",
-      "url": "https://www.producthunt.com/products/lelu-ai",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-25T09:24:47Z"
-    },
-    {
-      "id": 754,
-      "canonical_key": "web:producthunt.com/products/mistral-7b",
-      "name": "Mistral 5",
-      "url": "https://www.producthunt.com/products/mistral-7b",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-25T09:24:47Z"
-    },
-    {
-      "id": 773,
-      "canonical_key": "web:producthunt.com/products/openai-o3-mini",
-      "name": "Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/openai-o3-mini",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-25T09:24:38Z"
     }
   ],
   "weekly_reports": [
