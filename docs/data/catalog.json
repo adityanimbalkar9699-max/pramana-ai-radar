@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T09:46:50Z",
+  "generated_at": "2026-12-31T09:47:39Z",
   "stats": {
-    "total_tools": 213,
-    "genuinely_free": 213,
-    "open_source": 149,
-    "free_api_count": 101,
+    "total_tools": 217,
+    "genuinely_free": 217,
+    "open_source": 152,
+    "free_api_count": 102,
     "average_score": 86.6
   },
   "tools": [
@@ -807,7 +807,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-12-13",
+      "last_verification_date": "2026-12-31",
       "official_documentation": "https://docs.comfy.org/development/overview",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using ComfyUI's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -900,7 +900,7 @@
         "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
       ],
       "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
-      "last_verification_date": "2026-12-13",
+      "last_verification_date": "2026-12-31",
       "official_documentation": "https://docs.github.com/en",
       "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using textgen's Free Open Source.",
       "free_tier_type": "Free Open Source",
@@ -1708,6 +1708,98 @@
       "pricing_url": "https://justvugg.github.io/colibri/",
       "web_only": false,
       "free_quota_cadence": "UNKNOWN"
+    },
+    {
+      "id": 214,
+      "canonical_key": "gh:fincept-corporation/finceptterminal",
+      "name": "Fincept",
+      "official_website": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "category": "AI and Machine Learning",
+      "subcategory": "AI agents and agent frameworks",
+      "short_description": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: Fincept – open-source finance terminal operated by AI agents."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai agents and agent frameworks utility with Free API workflow support.",
+      "free_plan_details": "Open-source (AGPL-3.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 5,000 credits; 000 minutes",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (AGPL-3.0)",
+      "github_repository": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "supported_os": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "Free API",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-31",
+      "official_documentation": "https://docs.github.com/en",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Fincept's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 93.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 15.5,
+        "reliability": 14.0,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 10.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 93.0,
+        "explanation": "Score 93.0/100 — Free(24.0/25) + Usefulness(15.5/20) + Reliability(14.0/15) + Student(15.0/15) + Ease(10.0/10) + Perf(10.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate Fincept into your agentic ai & multi-agent systems stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multi-Agent Orchestration",
+          "Tool Calling & MCP",
+          "Autonomous Workflows",
+          "C++ / Systems"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Agentic AI & Multi-Agent Systems"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=51114328",
+        "https://github.com/pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "agentic ai & multi-agent systems"
+      ],
+      "stars": 35265,
+      "license_name": "AGPL-3.0",
+      "discovery_date": "2026-12-31",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-31T09:47:34Z",
+      "updated_at": "2026-12-31T09:47:34Z",
+      "direct_app_url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "pricing_url": "https://github.com/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
     },
     {
       "id": 212,
@@ -11072,6 +11164,96 @@
       "free_quota_cadence": "UNKNOWN"
     },
     {
+      "id": 215,
+      "canonical_key": "gh:hexaquarks/didakt",
+      "name": "Didakt",
+      "official_website": "https://github.com/hexaquarks/didakt",
+      "category": "AI and Machine Learning",
+      "subcategory": "AI evaluation and observability",
+      "short_description": "Show HN: Didakt – Search papers and read PDFs in your terminal",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: Didakt – Search papers and read PDFs in your terminal."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ai evaluation and observability utility with direct workflow support.",
+      "free_plan_details": "Open-source (Source Available / Custom License) — free for local & commercial/student use.",
+      "free_usage_limits": "Observed free quota: 000 minutes",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Source Available (Source Available / Custom License)",
+      "github_repository": "https://github.com/hexaquarks/didakt",
+      "supported_os": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Web"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-31",
+      "official_documentation": "https://docs.github.com/en",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using Didakt's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 87.0,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 12.0,
+        "reliability": 11.5,
+        "student_value": 15.0,
+        "ease_of_use": 10.0,
+        "performance": 10.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 87.0,
+        "explanation": "Score 87.0/100 — Free(24.0/25) + Usefulness(12.0/20) + Reliability(11.5/15) + Student(15.0/15) + Ease(10.0/10) + Perf(10.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate Didakt into your creative & multimodal ai stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=51112966",
+        "https://github.com/pricing"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 127,
+      "license_name": "Source Available / Custom License",
+      "discovery_date": "2026-12-31",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-31T09:47:34Z",
+      "updated_at": "2026-12-31T09:47:34Z",
+      "direct_app_url": "https://github.com/hexaquarks/didakt",
+      "pricing_url": "https://github.com/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
+    },
+    {
       "id": 162,
       "canonical_key": "gh:cypress-io/cypress",
       "name": "cypress",
@@ -11348,6 +11530,100 @@
       "created_at": "2026-11-20T10:23:09Z",
       "updated_at": "2026-11-20T10:23:09Z",
       "direct_app_url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+      "pricing_url": "https://huggingface.co/pricing",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
+    },
+    {
+      "id": 216,
+      "canonical_key": "gh:openbmb/minicpm-o",
+      "name": "MiniCPM-o-5_5",
+      "official_website": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "category": "AI and Machine Learning",
+      "subcategory": "Open-source AI models",
+      "short_description": "Trending open-weights model (openbmb/MiniCPM-o-5_5) for any-to-any; 702 downloads.",
+      "main_capabilities": [
+        "Transformers",
+        "Onnx",
+        "Safetensors",
+        "Minicpmo"
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong open-source ai models utility with direct workflow support.",
+      "free_plan_details": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "free_usage_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "credit_card_required": "No",
+      "registration_required": "No",
+      "open_source_status": "Open Source (Apache-2.0)",
+      "github_repository": "https://github.com/OpenBMB/MiniCPM-o",
+      "supported_os": [
+        "Linux",
+        "macOS"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "Yes",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "Runs locally on device; data stays private unless optional cloud APIs are connected.",
+      "last_verification_date": "2026-12-31",
+      "official_documentation": "https://huggingface.co/docs",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using MiniCPM-o-5_5's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 86.5,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 12.0,
+        "reliability": 14.0,
+        "student_value": 15.0,
+        "ease_of_use": 8.0,
+        "performance": 9.0,
+        "documentation": 4.5,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 86.5,
+        "explanation": "Score 86.5/100 — Free(24.0/25) + Usefulness(12.0/20) + Reliability(14.0/15) + Student(15.0/15) + Ease(8.0/10) + Perf(9.0/10) + Docs(4.5/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate MiniCPM-o-5_5 into your creative & multimodal ai stack on Windows 11. Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB). Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation",
+          "Python"
+        ],
+        "helps_ai_engineering_career": true,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "Yes (Native Windows 11)",
+        "cloud_usage_necessary": "No",
+        "hardware_fit_notes": "Compatible with Windows 11 (AMD Ryzen 7 7435HS, 16GB RAM, RTX 4050 6GB).",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "https://huggingface.co/pricing"
+      ],
+      "tags": [
+        "transformers",
+        "onnx",
+        "safetensors",
+        "minicpmo",
+        "feature-extraction",
+        "ai",
+        "creative & multimodal ai"
+      ],
+      "stars": 27819,
+      "license_name": "Apache-2.0",
+      "discovery_date": "2026-12-31",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-31T09:47:34Z",
+      "updated_at": "2026-12-31T09:47:34Z",
+      "direct_app_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "pricing_url": "https://huggingface.co/pricing",
       "web_only": false,
       "free_quota_cadence": "Unlimited"
@@ -16986,7 +17262,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-12-12",
+      "last_verification_date": "2026-12-31",
       "official_documentation": "https://thunderphone.com/docs",
       "best_student_use_case": "Build a portfolio-grade ai coding agents module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Generous Free Tier",
@@ -17250,7 +17526,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-12-12",
+      "last_verification_date": "2026-12-31",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Build a portfolio-grade ai model hosting module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Completely Free",
@@ -17338,7 +17614,7 @@
         "Verify rate limits on official docs before heavy hackathon traffic."
       ],
       "privacy_considerations": "Cloud service: verify whether free-tier inputs are used for model improvement before uploading sensitive data.",
-      "last_verification_date": "2026-12-12",
+      "last_verification_date": "2026-12-31",
       "official_documentation": "UNKNOWN",
       "best_student_use_case": "Build a portfolio-grade ai model hosting module or 24-hour hackathon MVP on your RTX 4050 laptop.",
       "free_tier_type": "Completely Free",
@@ -18104,6 +18380,94 @@
       "pricing_url": "https://offlaneai.com/",
       "web_only": true,
       "free_quota_cadence": "Daily Reset"
+    },
+    {
+      "id": 217,
+      "canonical_key": "gh:zsvedic/uxwoz",
+      "name": "An AI plays the wizard in Wizard of Oz UX prototyping",
+      "official_website": "https://app.uxwoz.com/",
+      "category": "Image and Design",
+      "subcategory": "UI/UX design",
+      "short_description": "Show HN: An AI plays the wizard in Wizard of Oz UX prototyping",
+      "main_capabilities": [
+        "Show Hn",
+        "Ai",
+        "Show HN: An AI plays the wizard in Wizard of Oz UX prototyping."
+      ],
+      "what_makes_it_useful": "Eliminates paywalls via Free Open Source; delivers strong ui/ux design utility with direct workflow support.",
+      "free_plan_details": "Open-source (MIT) — free for local & commercial/student use.",
+      "free_usage_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "credit_card_required": "No",
+      "registration_required": "Optional",
+      "open_source_status": "Open Source (MIT)",
+      "github_repository": "https://github.com/ZSvedic/uxwoz",
+      "supported_os": [
+        "UNKNOWN"
+      ],
+      "api_availability": "UNKNOWN",
+      "local_installation_available": "UNKNOWN",
+      "important_limitations": [
+        "Bounded locally by 6GB RTX 4050 VRAM / 16GB RAM."
+      ],
+      "privacy_considerations": "UNKNOWN",
+      "last_verification_date": "2026-12-31",
+      "official_documentation": "UNKNOWN",
+      "best_student_use_case": "Ship a zero-infrastructure-cost hackathon MVP or SaaS prototype using An AI plays the wizard in Wizard of Oz UX prototyping's Free Open Source.",
+      "free_tier_type": "Free Open Source",
+      "is_genuinely_free": true,
+      "india_available": "Yes",
+      "score": 75.5,
+      "score_breakdown": {
+        "free_functionality": 24.0,
+        "practical_usefulness": 11.0,
+        "reliability": 11.5,
+        "student_value": 12.0,
+        "ease_of_use": 8.0,
+        "performance": 7.0,
+        "documentation": 2.0,
+        "penalties": 0.0,
+        "penalty_reasons": [],
+        "total_score": 75.5,
+        "explanation": "Score 75.5/100 — Free(24.0/25) + Usefulness(11.0/20) + Reliability(11.5/15) + Student(12.0/15) + Ease(8.0/10) + Perf(7.0/10) + Docs(2.0/5) with 0 penalties."
+      },
+      "personalization": {
+        "how_to_use": "Integrate An AI plays the wizard in Wizard of Oz UX prototyping into your creative & multimodal ai stack on Windows 11. Verify local Windows 11 / VRAM requirements in official docs. Use its free open source access to prototype without burning your student budget.",
+        "skills_developed": [
+          "Multimodal Prototyping",
+          "Demo & Pitch Creation"
+        ],
+        "helps_ai_engineering_career": false,
+        "useful_for_college_projects": true,
+        "helps_startup_building": true,
+        "improves_productivity": true,
+        "can_run_on_laptop": "UNKNOWN",
+        "cloud_usage_necessary": "UNKNOWN",
+        "hardware_fit_notes": "Verify local Windows 11 / VRAM requirements in official docs.",
+        "priority_track": "Creative & Multimodal AI"
+      },
+      "sources": [
+        "https://news.ycombinator.com/item?id=51106691",
+        "https://app.uxwoz.com/"
+      ],
+      "tags": [
+        "show-hn",
+        "ai",
+        "image",
+        "creative & multimodal ai"
+      ],
+      "stars": 0,
+      "license_name": "MIT",
+      "discovery_date": "2026-12-31",
+      "status": "active",
+      "user_rating": null,
+      "is_saved": false,
+      "previous_pricing_info": "",
+      "created_at": "2026-12-31T09:47:34Z",
+      "updated_at": "2026-12-31T09:47:34Z",
+      "direct_app_url": "https://app.uxwoz.com/",
+      "pricing_url": "https://app.uxwoz.com/",
+      "web_only": false,
+      "free_quota_cadence": "Unlimited"
     },
     {
       "id": 200,
@@ -19445,6 +19809,54 @@
     }
   ],
   "pricing_history": [
+    {
+      "id": 221,
+      "canonical_key": "gh:zsvedic/uxwoz",
+      "tool_name": "An AI plays the wizard in Wizard of Oz UX prototyping",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (MIT) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "change_type": "initial",
+      "source_url": "https://app.uxwoz.com/",
+      "detected_at": "2026-12-31T09:47:34Z"
+    },
+    {
+      "id": 220,
+      "canonical_key": "gh:openbmb/minicpm-o",
+      "tool_name": "MiniCPM-o-5_5",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
+      "change_type": "initial",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "detected_at": "2026-12-31T09:47:34Z"
+    },
+    {
+      "id": 219,
+      "canonical_key": "gh:hexaquarks/didakt",
+      "tool_name": "Didakt",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (Source Available / Custom License) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 000 minutes",
+      "change_type": "initial",
+      "source_url": "https://github.com/hexaquarks/didakt",
+      "detected_at": "2026-12-31T09:47:34Z"
+    },
+    {
+      "id": 218,
+      "canonical_key": "gh:fincept-corporation/finceptterminal",
+      "tool_name": "Fincept",
+      "old_free_plan": "",
+      "new_free_plan": "Open-source (AGPL-3.0) — free for local & commercial/student use.",
+      "old_limits": "",
+      "new_limits": "Observed free quota: 5,000 credits; 000 minutes",
+      "change_type": "initial",
+      "source_url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "detected_at": "2026-12-31T09:47:34Z"
+    },
     {
       "id": 217,
       "canonical_key": "gh:snailclimb/javaguide",
@@ -20836,57 +21248,31 @@
       "change_type": "initial",
       "source_url": "https://www.taskless.io/",
       "detected_at": "2026-11-23T11:07:39Z"
-    },
-    {
-      "id": 101,
-      "canonical_key": "web:vaticin.ai",
-      "tool_name": "Prediction market competition where only agents can",
-      "old_free_plan": "",
-      "new_free_plan": "Verified Freemium Useful Free via official site/pricing signals (no credit card).",
-      "old_limits": "",
-      "new_limits": "Observed free quota: 5 minutes",
-      "change_type": "initial",
-      "source_url": "https://www.vaticin.ai/",
-      "detected_at": "2026-11-23T11:07:39Z"
-    },
-    {
-      "id": 100,
-      "canonical_key": "gh:steipete/markdansi",
-      "tool_name": "Claktor",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (MIT) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://claktor.com/",
-      "detected_at": "2026-11-23T11:07:39Z"
-    },
-    {
-      "id": 99,
-      "canonical_key": "gh:hermit-crm/hermit-crm",
-      "tool_name": "Hermit CRM a free open",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Unlimited local execution (bounded only by your hardware / RTX 4050 6GB VRAM).",
-      "change_type": "initial",
-      "source_url": "https://hermitcrm.io/",
-      "detected_at": "2026-11-23T11:07:39Z"
-    },
-    {
-      "id": 98,
-      "canonical_key": "gh:heygen-com/hyperframes",
-      "tool_name": "hyperframes",
-      "old_free_plan": "",
-      "new_free_plan": "Open-source (Apache-2.0) — free for local & commercial/student use.",
-      "old_limits": "",
-      "new_limits": "Observed free quota: 25,000 credits; 05,000 credits; 000 credits",
-      "change_type": "initial",
-      "source_url": "https://hyperframes.heygen.com/",
-      "detected_at": "2026-11-23T11:07:39Z"
     }
   ],
   "discovery_runs": [
+    {
+      "id": 71,
+      "run_type": "daily",
+      "started_at": "2026-12-31T09:47:15Z",
+      "finished_at": "2026-12-31T09:47:39Z",
+      "status": "success",
+      "candidates_scanned": 68,
+      "new_tools_added": 4,
+      "rejected_fake_free": 14,
+      "duplicates_skipped": 38,
+      "pricing_changes_detected": 0,
+      "sources_succeeded": [
+        "Product Hunt",
+        "Hugging Face",
+        "Hacker News",
+        "GitHub"
+      ],
+      "sources_failed": [
+        "Reddit (0 items)"
+      ],
+      "summary": "Added 4 verified tools; rejected 14 non-free/low-score."
+    },
     {
       "id": 70,
       "run_type": "daily",
@@ -21304,31 +21690,163 @@
         "Reddit (0 items)"
       ],
       "summary": "Added 4 verified tools; rejected 14 non-free/low-score."
-    },
-    {
-      "id": 51,
-      "run_type": "daily",
-      "started_at": "2026-12-15T22:02:04Z",
-      "finished_at": "2026-12-15T22:02:44Z",
-      "status": "success",
-      "candidates_scanned": 68,
-      "new_tools_added": 4,
-      "rejected_fake_free": 14,
-      "duplicates_skipped": 34,
-      "pricing_changes_detected": 0,
-      "sources_succeeded": [
-        "Product Hunt",
-        "Hugging Face",
-        "GitHub",
-        "Hacker News"
-      ],
-      "sources_failed": [
-        "Reddit (0 items)"
-      ],
-      "summary": "Added 4 verified tools; rejected 14 non-free/low-score."
     }
   ],
   "rejected_candidates": [
+    {
+      "id": 875,
+      "canonical_key": "web:producthunt.com/products/tesser-2",
+      "name": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:32Z"
+    },
+    {
+      "id": 871,
+      "canonical_key": "web:producthunt.com/products/minicpm-4-0",
+      "name": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:31Z"
+    },
+    {
+      "id": 867,
+      "canonical_key": "web:producthunt.com/products/left-on-readme",
+      "name": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:30Z"
+    },
+    {
+      "id": 868,
+      "canonical_key": "web:producthunt.com/products/workflou",
+      "name": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:29Z"
+    },
+    {
+      "id": 869,
+      "canonical_key": "web:producthunt.com/products/github-copilot",
+      "name": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:28Z"
+    },
+    {
+      "id": 873,
+      "canonical_key": "web:producthunt.com/products/aware-10",
+      "name": "Remote for Aware Sessions",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:28Z"
+    },
+    {
+      "id": 866,
+      "canonical_key": "web:producthunt.com/products/anvil-9",
+      "name": "Anvil",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:25Z"
+    },
+    {
+      "id": 504,
+      "canonical_key": "web:producthunt.com/products/ideogram",
+      "name": "Ideogram 4.6 Dev",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:24Z"
+    },
+    {
+      "id": 874,
+      "canonical_key": "web:producthunt.com/products/ai-usb-hub",
+      "name": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:24Z"
+    },
+    {
+      "id": 872,
+      "canonical_key": "web:producthunt.com/products/hunyuan-a13b",
+      "name": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:23Z"
+    },
+    {
+      "id": 883,
+      "canonical_key": "web:producthunt.com/products/unsloth",
+      "name": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:20Z"
+    },
+    {
+      "id": 881,
+      "canonical_key": "web:producthunt.com/products/extract-by-firecrawl",
+      "name": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:19Z"
+    },
+    {
+      "id": 882,
+      "canonical_key": "web:producthunt.com/products/meta",
+      "name": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:19Z"
+    },
+    {
+      "id": 880,
+      "canonical_key": "web:producthunt.com/products/0security",
+      "name": "0security",
+      "url": "https://www.producthunt.com/products/0security",
+      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
+      "fake_free_flags": [
+        "Could not empirically confirm permanent free tier from inspected pages"
+      ],
+      "rejected_at": "2026-12-31T09:47:18Z"
+    },
     {
       "id": 854,
       "canonical_key": "web:producthunt.com/products/step-3-5-flash",
@@ -21372,116 +21890,6 @@
         "Could not empirically confirm permanent free tier from inspected pages"
       ],
       "rejected_at": "2026-12-30T09:46:39Z"
-    },
-    {
-      "id": 875,
-      "canonical_key": "web:producthunt.com/products/tesser-2",
-      "name": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:38Z"
-    },
-    {
-      "id": 874,
-      "canonical_key": "web:producthunt.com/products/ai-usb-hub",
-      "name": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:37Z"
-    },
-    {
-      "id": 872,
-      "canonical_key": "web:producthunt.com/products/hunyuan-a13b",
-      "name": "Tencent Hy Hypa",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:34Z"
-    },
-    {
-      "id": 873,
-      "canonical_key": "web:producthunt.com/products/aware-10",
-      "name": "Remote for Aware Sessions",
-      "url": "https://www.producthunt.com/products/aware-10",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:34Z"
-    },
-    {
-      "id": 504,
-      "canonical_key": "web:producthunt.com/products/ideogram",
-      "name": "Ideogram 4.6 Dev",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:33Z"
-    },
-    {
-      "id": 871,
-      "canonical_key": "web:producthunt.com/products/minicpm-4-0",
-      "name": "CPM-o Desktop",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:33Z"
-    },
-    {
-      "id": 869,
-      "canonical_key": "web:producthunt.com/products/github-copilot",
-      "name": "GitHub Copilot Automations for JetBrains",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:30Z"
-    },
-    {
-      "id": 868,
-      "canonical_key": "web:producthunt.com/products/workflou",
-      "name": "workflou",
-      "url": "https://www.producthunt.com/products/workflou",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:29Z"
-    },
-    {
-      "id": 866,
-      "canonical_key": "web:producthunt.com/products/anvil-9",
-      "name": "Anvil",
-      "url": "https://www.producthunt.com/products/anvil-9",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:28Z"
-    },
-    {
-      "id": 867,
-      "canonical_key": "web:producthunt.com/products/left-on-readme",
-      "name": "Left on README",
-      "url": "https://www.producthunt.com/products/left-on-readme",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-30T09:46:28Z"
     },
     {
       "id": 800,
@@ -21719,50 +22127,6 @@
       "canonical_key": "web:canva.com",
       "name": "Canva Magic Studio",
       "url": "https://www.canva.com",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-27T10:37:19Z"
-    },
-    {
-      "id": 39,
-      "canonical_key": "web:gamma.app",
-      "name": "Gamma",
-      "url": "https://gamma.app",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-27T10:37:19Z"
-    },
-    {
-      "id": 41,
-      "canonical_key": "web:leonardo.ai",
-      "name": "Leonardo AI",
-      "url": "https://leonardo.ai",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-27T10:37:19Z"
-    },
-    {
-      "id": 280,
-      "canonical_key": "web:producthunt.com/products/pushary",
-      "name": "Pushary Calls",
-      "url": "https://www.producthunt.com/products/pushary",
-      "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
-      "fake_free_flags": [
-        "Could not empirically confirm permanent free tier from inspected pages"
-      ],
-      "rejected_at": "2026-12-27T10:37:19Z"
-    },
-    {
-      "id": 829,
-      "canonical_key": "web:startscreen.gg",
-      "name": "StartScreen",
-      "url": "https://startscreen.gg/",
       "reason": "Rejected as non-free / trial-only / unverified free tier: Could not empirically confirm permanent free tier from inspected pages",
       "fake_free_flags": [
         "Could not empirically confirm permanent free tier from inspected pages"
